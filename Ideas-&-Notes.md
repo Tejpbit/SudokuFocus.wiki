@@ -30,7 +30,7 @@ Gäller även layout för guesses.
   - Halvmånesvep höger-upp-vänster
 
 Hjulet kan användas som för flertal funktioner.
-¾ cirkel höger-upp-vänster-ner
+  - ¾ cirkel höger-upp-vänster-ner
 Etc
 
 
