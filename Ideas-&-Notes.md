@@ -6,6 +6,8 @@ Hur ser huvudmenyn ut?
 * Hur kommer man åt att byta selector variant när man spelar? Finns det en knapp att komma till settings?
   - Ja en options meny som är ganska fet/”otymplig” för att kunna specifiera settings som passar användaren bra //Johan
 
+***
+
 Options Meny
 Settings för att ändra ordnigen på nummer
 ```
@@ -15,16 +17,17 @@ Settings för att ändra ordnigen på nummer
 ```
 Gäller även layout för guesses.
 
-White/Dark Mode
+***
 
-Några defaults för “Selection tool” (Circle, square, etc)
-	Potential för att dra in pengar kanske finns här?
+* White/Dark Mode
 
-Olika svepningar som kan användas för funktioner.
-Halvmånesvep vänster-ner-höger
-Halvmånesvep höger-ner-vänster
-Halvmånesvep vänster-upp-höger
-Halvmånesvep höger-upp-vänster
+*Några defaults för “Selection tool” (Circle, square, etc)
+
+* Olika svepningar som kan användas för funktioner.
+  - Halvmånesvep vänster-ner-höger
+  - Halvmånesvep höger-ner-vänster
+  - Halvmånesvep vänster-upp-höger
+  - Halvmånesvep höger-upp-vänster
 
 Hjulet kan användas som för flertal funktioner.
 ¾ cirkel höger-upp-vänster-ner
