@@ -21,7 +21,7 @@ Gäller även layout för guesses.
 
 * White/Dark Mode
 
-*Några defaults för “Selection tool” (Circle, square, etc)
+* Några defaults för “Selection tool” (Circle, square, etc)
 
 * Olika svepningar som kan användas för funktioner.
   - Halvmånesvep vänster-ner-höger
@@ -32,12 +32,9 @@ Gäller även layout för guesses.
 Hjulet kan användas som för flertal funktioner.
   - ¾ cirkel höger-upp-vänster-ner
 Etc
-
-
 Kan även ha som knappar.
 
-
-
+***
 
 Easter Eggs:
 Svep 3-center-1-center-4 (Släpp/eller center släpp?) för att fylla i Pi symbol π
