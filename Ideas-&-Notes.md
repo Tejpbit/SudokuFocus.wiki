@@ -3,9 +3,8 @@ Enjoy the Swenglish
 Att fundera på:
 Hur ser huvudmenyn ut?
 
-Hur kommer man åt att byta selector variant när man spelar? Finns det en knapp att komma till settings?
-
-Ja en options meny som är ganska fet/”otymplig” för att kunna specifiera settings som passar användaren bra //Johan
+* Hur kommer man åt att byta selector variant när man spelar? Finns det en knapp att komma till settings?
+* Ja en options meny som är ganska fet/”otymplig” för att kunna specifiera settings som passar användaren bra //Johan
 
 Options Meny
 Settings för att ändra ordnigen på nummer
