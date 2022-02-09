@@ -39,4 +39,5 @@ Kan även ha som knappar.
 * Easter Eggs:
   - Svep 3-center-1-center-4 (Släpp/eller center släpp?) för att fylla i Pi symbol π
 
-
+* Time wheel for undoing/forwarding moves
+  - Can also be done as a timeline at the bottom. (Moar options menu!!! :D)
