@@ -38,8 +38,47 @@ Kan även ha som knappar.
 
 ***
 
+* Daily challenge
+  - Easy/Medium/Hard or just one of random difficulty?
+  - One solve, no retries to get a better time.
+  - Allow for X number of "freebies"? (It solves X number of unfilled cells for you)
+
+Weekly Challenge
+  - A set of sudokus that can be done over the week, 3-5 (or 7?)
+  - Score is the average time between them.
+
+Monthly?
+
+***
+
+* Tournament
+  - Get matched with opponent and move forward in the matching ladder.
+
+* FFA Speed game
+  - Set time where everyone starts the same sudoku, first one to solve wins.
+
+***
+
 * Time wheel for undoing/forwarding moves
   - Can also be done as a timeline at the bottom. (Moar options menu!!! :D)
+
+* APS/M (Actions per Second/Minute)
+
+* Jigsaw Sudoku
+
+* Killer Sudoku (Sum of zone indicates sum of numbers/digits in that zone)
+
+* Colour Sudoku
+
+* 2*2 Sudoku
+
+* 2*3 Sudoku
+
+* Super Sudoku (4*4)
+
+* Samurai Sudoku (Joined Sudoku fields)
+
+* OMGWTFBBQ SUDOKU https://imgur.com/gallery/fNL6kuC
 
 ***
 
