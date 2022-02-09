@@ -1,1 +1,2 @@
-Welcome to the SudokuFocus wiki!
+Ideas & Notes to the right
+---------------------------------------------------------->
