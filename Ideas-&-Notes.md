@@ -31,6 +31,8 @@ Gäller även layout för guesses.
 
 Hjulet kan användas som för flertal funktioner.
   - ¾ cirkel höger-upp-vänster-ner
+    - Clear selected box/cell from all guesses and submits.
+
 Etc
 Kan även ha som knappar.
 
