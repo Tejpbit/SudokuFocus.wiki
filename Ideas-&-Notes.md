@@ -62,6 +62,8 @@ Monthly?
 * Time wheel for undoing/forwarding moves
   - Can also be done as a timeline at the bottom. (Moar options menu!!! :D)
 
+***
+
 * APS/M (Actions per Second/Minute)
 
 * Jigsaw Sudoku
@@ -82,5 +84,5 @@ Monthly?
 
 ***
 
-* Easter Eggs:
-  - Svep 3-center-1-center-4 (Släpp/eller center släpp?) för att fylla i Pi symbol π
+### Easter Eggs:
+* Svep 3-center-1-center-4 (Släpp/eller center släpp?) för att fylla i Pi symbol π
