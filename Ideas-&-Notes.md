@@ -1,10 +1,17 @@
 Enjoy the Swenglish
 
-Att fundera på:
-Hur ser huvudmenyn ut?
+### Core Game
 
-* Hur kommer man åt att byta selector variant när man spelar? Finns det en knapp att komma till settings?
-  - Ja en options meny som är ganska fet/”otymplig” för att kunna specifiera settings som passar användaren bra //Johan
+* White/Dark Mode
+
+* Defaults for “Selection tool” (Circle, Square)(More can be added later)
+
+### To think about
+
+* Hur ser huvudmenyn ut?
+
+* How to change selector while playing, is there a button to get to settings?
+  - A options menu with lots of options will be needed to specify satisfactory of settings for multiple users. //Et
 
 ***
 
@@ -19,9 +26,9 @@ Gäller även layout för guesses.
 
 ***
 
-* White/Dark Mode
 
-* Några defaults för “Selection tool” (Circle, square, etc)
+
+
 
 * Olika svepningar som kan användas för funktioner.
   - Halvmånesvep vänster-ner-höger
@@ -50,6 +57,7 @@ Weekly Challenge
 Monthly?
 
 ***
+### Competitions
 
 * Tournament
   - Get matched with opponent and move forward in the matching ladder.
@@ -62,9 +70,11 @@ Monthly?
 * Time wheel for undoing/forwarding moves
   - Can also be done as a timeline at the bottom. (Moar options menu!!! :D)
 
+* APS/M (Actions per Second/Minute)
+
 ***
 
-* APS/M (Actions per Second/Minute)
+### Additional Game Modes/Kinds of Sudoku
 
 * Jigsaw Sudoku
 
