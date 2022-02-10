@@ -30,9 +30,6 @@ Enjoy the Swenglish
   - Will also apply for the layout of guesses (possibly separate menu).
 
 
-***
-
-
 * Olika svepningar som kan användas för funktioner.
   - Halvmånesvep vänster-ner-höger
   - Halvmånesvep höger-ner-vänster
@@ -47,6 +44,11 @@ Etc
 Kan även ha som knappar.
 
 ***
+
+### Planned Features
+
+* Time wheel for undoing/forwarding moves
+  - Can also be done as a timeline at the bottom. (Moar options menu!!! :D)
 
 * Daily challenge
   - Easy/Medium/Hard or just one of random difficulty?
@@ -70,16 +72,17 @@ Monthly?
 
 ***
 
-* Time wheel for undoing/forwarding moves
-  - Can also be done as a timeline at the bottom. (Moar options menu!!! :D)
 
-* Actions per Second/Minute (APS/M)
 
 ***
 ### Easter Eggs:
 * Swipe 3-center-1-center-4 (Release/or center release?) to fill in Pi symbol π
-***
 
+***
+### Random ideas that needs some more thinking
+* Actions per Second/Minute (APS/M)
+
+***
 ### Additional Game Modes/Kinds of Sudoku
 
 * Jigsaw Sudoku
@@ -97,5 +100,3 @@ Monthly?
 * Samurai Sudoku (Joined Sudoku fields)
 
 * OMGWTFBBQ SUDOKU https://imgur.com/gallery/fNL6kuC
-
-***
