@@ -71,10 +71,6 @@ Kan även ha som knappar.
   - Set time where everyone starts the same sudoku, first one to solve wins.
 
 ***
-
-
-
-***
 ### Easter Eggs:
 * Swipe 3-center-1-center-4 (Release/or center release?) to fill in Pi symbol π
 
