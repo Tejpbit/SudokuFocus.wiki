@@ -55,11 +55,11 @@ Kan även ha som knappar.
   - One solve, no retries to get a better time.
   - Allow for X number of "freebies"? (It solves X number of unfilled cells for you)
 
-Weekly Challenge
+* Weekly Challenge
   - A set of sudokus that can be done over the week, 3-5 (or 7?)
   - Score is the average time between them.
 
-Monthly?
+* Monthly?
 
 ***
 ### Competitions
