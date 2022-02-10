@@ -6,28 +6,31 @@ Enjoy the Swenglish
 
 * Defaults for “Selection tool” (Circle, Square)(More can be added later)
 
+* Multitouch, touch two or more cells at once to swipe in numbers, Super Sonic Speed Style!
+
 ### To think about
 
-* Hur ser huvudmenyn ut?
+* Potential first time startup to demonstrate basic concepts
+
+* How should main menu be designed?
 
 * How to change selector while playing, is there a button to get to settings?
   - A options menu with lots of options will be needed to specify satisfactory of settings for multiple users. //Et
 
 ***
 
-Options Meny
-Settings för att ändra ordnigen på nummer
+### Options Menu
+
+* Settings to change order of digits
 ```
 1-2-3          3-2-1
-4-5-6    ->    6-5-4   -> Några pre defined defaults men även custom format
+4-5-6    ->    6-5-4   -> Some pre defined defaults but also an option for custom format.
 7-8-9          9-8-7
 ```
-Gäller även layout för guesses.
+  - Will also apply for the layout of guesses (possibly separate menu).
+
 
 ***
-
-
-
 
 
 * Olika svepningar som kan användas för funktioner.
@@ -70,8 +73,11 @@ Monthly?
 * Time wheel for undoing/forwarding moves
   - Can also be done as a timeline at the bottom. (Moar options menu!!! :D)
 
-* APS/M (Actions per Second/Minute)
+* Actions per Second/Minute (APS/M)
 
+***
+### Easter Eggs:
+* Swipe 3-center-1-center-4 (Release/or center release?) to fill in Pi symbol π
 ***
 
 ### Additional Game Modes/Kinds of Sudoku
@@ -93,6 +99,3 @@ Monthly?
 * OMGWTFBBQ SUDOKU https://imgur.com/gallery/fNL6kuC
 
 ***
-
-### Easter Eggs:
-* Svep 3-center-1-center-4 (Släpp/eller center släpp?) för att fylla i Pi symbol π
